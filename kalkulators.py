@@ -43,6 +43,12 @@ def btnCommand (command):
     e.delete(0,END)
     return 0
 #===================================================================================================================
+def Clear():
+    e.delete(0,END)
+    num1=0
+    mathOp=""
+    return 0
+#===================================================================================================================
 e=Entry(mansLogs,width=15,bd=10,font=('Arial black',20))
 #===================================================================================================================
 btn0=Button(mansLogs, text='0', padx='40', pady='20',bd=10,font=('Arial black',20),bg='grey',command=lambda:btnClick(0))
@@ -62,14 +68,14 @@ btn9=Button(mansLogs,text='9',padx='40',pady='20',bd=10,font=('Arial black',20),
 btnSum=Button(mansLogs,text='+',padx='40',pady='20',bd=10,font=('Arial black',20),bg='cyan', command=lambda:btnCommand('+'))
 btnSub=Button(mansLogs,text='-',padx='40',pady='20',bd=10,font=('Arial black',20),bg='cyan',command=lambda:btnCommand('-'))
 btnEq=Button(mansLogs,text='=', padx='40',pady='20',bd=10,font=('Arial black',20),bg='cyan', command=vienads)
-btnDel=Button(mansLogs,text='C',padx='39',pady='20',bd=10,font=('Arial black',20),fg="red",bg='cyan')
+btnDel=Button(mansLogs,text='C',padx='39',pady='20',bd=10,font=('Arial black',20),fg="red",bg='cyan', command=Clear)
 btnReiz=Button(mansLogs,text='*',padx='40',pady='20',bd=10,font=('Arial black',20),bg='cyan',command=lambda:btnCommand('*'))
 btnZīm=Button(mansLogs,text='+/-',padx='31',pady='20',bd=10,font=('Arial black',20),bg='cyan')
 btnKāp=Button(mansLogs,text='x²',padx='34.5',pady='20',bd=10,font=('Arial black',20),bg='cyan')
 btnKvad=Button(mansLogs,text='√',padx='40',pady='20',bd=10,font=('Arial black',20),bg='cyan')
 btnDal=Button(mansLogs,text='/',padx='43',pady='20',bd=10,font=('Arial black',20),bg='cyan',command=lambda:btnCommand('/'))
 btnCom=Button(mansLogs,text='.',padx='40',pady='20',bd=10,font=('Arial black',20),bg='cyan')
-
+#===================================================================================================================
 
 btn0.grid(row=5, column=1)
 btnEq.grid(row=5,column=3)
@@ -97,5 +103,7 @@ btnKāp.grid(row=1,column=1)
 btnDal.grid(row=1,column=3)
 
 e.grid(row=0,column=0,columnspan=4)
+#===================================================================================================================
+
 
 mansLogs.mainloop()
