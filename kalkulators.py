@@ -7,7 +7,7 @@ mansLogs=Tk()
 mansLogs.title('Kalkulators')
 
 mansLogs.geometry('570x670')
-mansLogs(bg='blue')
+mansLogs.configure(bg='pink')
 #===================================================================================================================
 def btnClick(number):
     current=e.get() #nolasa esošo skaitli
