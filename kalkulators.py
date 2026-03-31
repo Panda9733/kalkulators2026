@@ -7,7 +7,7 @@ mansLogs=Tk()
 mansLogs.title('Kalkulators')
 
 mansLogs.geometry('570x670')
-mansLogs.configure(bg='pink')
+mansLogs.configure(bg='black')
 #===================================================================================================================
 def btnClick(number): #ciparu darbība
     current=e.get() #nolasa esošo skaitli
@@ -34,7 +34,7 @@ def vienads(): #Vienādības zīmes darbība
     e.insert(0,str(result))
     return 0
 #===================================================================================================================
-def btnCommand (command): #Saskaitīsanas un visas darbības
+def btnCommand (command): #Darbības zīmes strādāšana
     global number
     global mathOp
     global num1
@@ -147,4 +147,4 @@ e.grid(row=0,column=0,columnspan=4)
 #===================================================================================================================
 
 
-mansLogs.mainloop()
+mansLogs.mainloop()# Lai strādātu atkārtoti
