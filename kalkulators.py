@@ -90,7 +90,7 @@ def min(): # plus mīnus darbība
     e.insert(0, num1)
     return 0
 #===================================================================================================================
-e=Entry(mansLogs,width=20,bd=10,font=('Arial black',20), fg='green', bg='purple') #Ievades loga izskats
+e=Entry(mansLogs,width=20,bd=10,font=('Arial black',20), fg='Pink', bg='purple') #Ievades loga izskats
 #=================================================================================================================== visi cipari un darbības zīmes
 btn0=Button(mansLogs, text='0', padx='40', pady='20',bd=10,font=('Arial black',20),fg='white', bg='black',command=lambda:btnClick(0))
 
