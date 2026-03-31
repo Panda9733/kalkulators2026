@@ -2,21 +2,21 @@ from tkinter import*
 from math import*
 import tkinter as tk
 import numbers
-
+#loga izveide
 mansLogs=Tk()
 mansLogs.title('Kalkulators')
 
 mansLogs.geometry('570x670')
 mansLogs.configure(bg='pink')
 #===================================================================================================================
-def btnClick(number):
+def btnClick(number): #ciparu darbība
     current=e.get() #nolasa esošo skaitli
     e.delete(0,END) #nodzēš
     newNumber=str(current)+str(number) #esošajam skaitlis pieskaitīs uzspiestās pogas skaitlim
     e.insert(0,newNumber) # ievieto displejā
     return 0
 #===================================================================================================================
-def vienads():
+def vienads(): #Vienādības zīmes darbība
     global num2
     num2=(float(e.get()))
     result=0
@@ -34,7 +34,7 @@ def vienads():
     e.insert(0,str(result))
     return 0
 #===================================================================================================================
-def btnCommand (command):
+def btnCommand (command): #Saskaitīsanas un visas darbības
     global number
     global mathOp
     global num1
@@ -44,13 +44,13 @@ def btnCommand (command):
     e.delete(0,END)
     return 0
 #===================================================================================================================
-def Clear():
+def Clear(): #Izdzēšanas darbība
     e.delete(0,END)
     num1=0
     mathOp=""
     return 0
 #===================================================================================================================
-def sq_rt():
+def sq_rt(): #Kvadrāt saknes darbība
     global operator
     global num1
     global mathOp
@@ -60,7 +60,7 @@ def sq_rt():
     e.insert(0,num1)
     return 0
 #===================================================================================================================
-def kvad():
+def kvad(): #Kāpināšana kvadrātā
     global operator
     global num1
     global mathOp
@@ -70,7 +70,7 @@ def kvad():
     e.insert(0,num1)
     return 0
 #===================================================================================================================
-def logaritms():
+def logaritms(): #Log darbība
     global operator
     global num1
     global mathOp
@@ -81,7 +81,7 @@ def logaritms():
     e.insert(0,str(num1))
     return 0
  #=================================================================================================================== 
-def min():
+def min(): # plus mīnus darbība
     global operator
     global mathOp
     global num1
@@ -90,8 +90,8 @@ def min():
     e.insert(0, num1)
     return 0
 #===================================================================================================================
-e=Entry(mansLogs,width=20,bd=10,font=('Arial black',20), fg='green', bg='purple')
-#===================================================================================================================
+e=Entry(mansLogs,width=20,bd=10,font=('Arial black',20), fg='green', bg='purple') #Ievades loga izskats
+#=================================================================================================================== visi cipari un darbības zīmes
 btn0=Button(mansLogs, text='0', padx='40', pady='20',bd=10,font=('Arial black',20),fg='white', bg='black',command=lambda:btnClick(0))
 
 btn1=Button(mansLogs,text='1',padx='40',pady='20',bd=10,font=('Arial black',20),fg='white', bg='black',command=lambda:btnClick(1))
@@ -117,7 +117,7 @@ btnKvad=Button(mansLogs,text='√',padx='40',pady='20',bd=10,font=('Arial black'
 btnDal=Button(mansLogs,text='/',padx='43',pady='20',bd=10,font=('Arial black',20),fg='white',bg='orange',command=lambda:btnCommand('/'))
 btnCom=Button(mansLogs,text='log',padx='35',pady='20',bd=10,font=('Arial black',18),fg='white',bg='orange', command=logaritms)
 #===================================================================================================================
-
+# Atrašanās vieta
 btn0.grid(row=5, column=1)
 btnEq.grid(row=5,column=3)
 btnZīm.grid(row=5,column=0)
